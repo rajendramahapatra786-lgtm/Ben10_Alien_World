@@ -1,0 +1,11 @@
+{% load static %}
+
+<div class="content-box">
+
+    <h1>{{ title }}</h1>
+
+    <img src="{% static 'img/'|add:alien_img %}" alt="alien" width="300">
+
+    <p>{{ info }}</p>
+
+</div>

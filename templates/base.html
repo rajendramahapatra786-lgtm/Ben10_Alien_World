@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Ben 10 Alien World</title>
+
+    <link rel="stylesheet" href="{% static 'css/navbar.css' %}">
+    <link rel="stylesheet" href="{% static 'css/content.css' %}">
+    <link rel="stylesheet" href="{% static 'css/footer.css' %}">
+</head>
+
+<body>
+
+    <video autoplay muted loop id="bg-video">
+        <source src="{% static 'video/'|add:bg_video %}" type="video/mp4">
+    </video>
+
+    {% include 'nav.html' %}
+
+    {% include 'content.html' %}
+
+    {% include 'footer.html' %}
+
+    <script>
+        document.addEventListener("click", function () {
+            const video = document.getElementById("bg-video");
+            video.muted = false;
+            video.volume = 1;   // maximum volume
+            video.play();
+        }, { once: true });
+    </script>
+
+</body>
+
+</html>

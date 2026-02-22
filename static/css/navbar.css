@@ -1,0 +1,27 @@
+/* ===== HEADER ===== */
+header{
+    background: #00ff88;
+    color: #003;
+    padding: 20px;
+    font-size: 26px;
+    font-weight: bold;
+    position: relative;
+    z-index: 10;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    margin: 0 12px;
+    color: #003;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
