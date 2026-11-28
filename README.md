@@ -59,9 +59,6 @@ ben10-alien-world/
 
 ---
 
-
----
-
 ## 📌 Learning Outcomes
 
 ✔ Understanding Django project structure  
