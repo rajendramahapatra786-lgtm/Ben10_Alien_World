@@ -28,18 +28,19 @@ The project demonstrates how Django templates, static files, and views work toge
 
 ## 📂 Project Structure
 
+```text
 ben10-alien-world/
 │
-├── ben10/                # Main Django project folder
+├── ben10/                    # Main Django project folder
 │   ├── settings.py
-│   ├── urls.py
+│   └── urls.py
 │
-├── aliens/               # App folder
+├── aliens/                   # App folder
 │   ├── views.py
-│   ├── urls.py
+│   └── urls.py
 │
 ├── templates/
-│   └── base.html         # Main template file
+│   └── base.html             # Main template file
 │
 ├── static/
 │   ├── css/
@@ -56,6 +57,7 @@ ben10-alien-world/
 │
 ├── manage.py
 └── README.md
+```
 
 ---
 
