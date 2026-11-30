@@ -12,7 +12,7 @@
 
 <body>
 
-    <video autoplay muted loop id="bg-video">
+    <video autoplay muted loop playsinline id="bg-video">
         <source src="{% static 'video/'|add:bg_video %}" type="video/mp4">
     </video>
 
@@ -23,12 +23,32 @@
     {% include 'footer.html' %}
 
     <script>
-        document.addEventListener("click", function () {
-            const video = document.getElementById("bg-video");
+        const video = document.getElementById("bg-video");
+
+        // Check if sound was already enabled
+        const soundEnabled = localStorage.getItem("ben10SoundEnabled");
+
+        if (soundEnabled === "true") {
             video.muted = false;
-            video.volume = 1;   // maximum volume
+            video.volume = 1;
+
+            video.play().catch(error => {
+                console.log("Autoplay with sound blocked:", error);
+            });
+        } else {
+            video.muted = true;
             video.play();
-        }, { once: true });
+        }
+
+        // Click the actual video to enable sound
+        video.addEventListener("click", function () {
+            video.muted = false;
+            video.volume = 1;
+
+            localStorage.setItem("ben10SoundEnabled", "true");
+
+            video.play();
+        });
     </script>
 
 </body>
