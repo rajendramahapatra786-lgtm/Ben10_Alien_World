@@ -73,3 +73,8 @@ ben10-alien-world/
 
 ## 👨‍💻 Author
 creadted by Rajendra😎
+
+---
+
+## ⭐ Support
+If you like this project, consider giving the repository a ⭐ on GitHub!
