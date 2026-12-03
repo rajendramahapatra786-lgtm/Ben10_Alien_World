@@ -67,7 +67,6 @@ ben10-alien-world/
 ✔ Using templates & static files  
 ✔ Rendering dynamic content  
 ✔ Managing background videos & images  
-✔ Separating CSS for better design  
 
 ---
 
