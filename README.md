@@ -66,7 +66,7 @@ ben10-alien-world/
 ✔ Understanding Django project structure  
 ✔ Using templates & static files  
 ✔ Rendering dynamic content  
-✔ Managing background videos & images  
+✔ Managing background videos & image  
 
 ---
 
